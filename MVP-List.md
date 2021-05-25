@@ -1,20 +1,20 @@
-**1. Setting up Heroku (1 Day)**
+* **1. Setting up Heroku (1 Day)**
 
-**2. User Authentication (2 Days)**
-     1. Allow users to sign up, sign up, and log out.
-     2. Users cannot pin to boards without authorization.
-     3. Create demo users.
+* **2. User Authentication (2 Days)**
+     * Allow users to sign up, sign up, and log out.
+     * Users cannot pin to boards without authorization.
+     * Create demo users.
 
-**3. Profile **
-     1. Allow logged-in users create and edit profiles.
-     2. Allow logged-in users to view and add boards to profile
-     3. Allow logged-in users to search pins from profile.
+* **3. Profile **
+     * 1. Allow logged-in users create and edit profiles.
+     * 2. Allow logged-in users to view and add boards to profile
+     * 3. Allow logged-in users to search pins from profile.
 
-**4. Boards and Pins**
-     1. Allows logged-in users to add pins to boards based on category of interest. 
-     2. Allows logged-in users to organize their pins from board.
-     3. Allows logged-in users to favorite pins.
-     4. Allows logged-in users to add notes to pins.
+* **4. Boards and Pins**
+     * 1. Allows logged-in users to add pins to boards based on category of interest. 
+     * 2. Allows logged-in users to organize their pins from board.
+     * 3. Allows logged-in users to favorite pins.
+     * 4. Allows logged-in users to add notes to pins.
 
 **5. Follows**
      1. Allows logged-in users to follow other users with created accounts.
