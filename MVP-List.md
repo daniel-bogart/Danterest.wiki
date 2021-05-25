@@ -1,4 +1,4 @@
-## Danterest is a website where users can explore categories of photos with descriptions based on their interests or the interests of those that the user follows. Users will be able to save these "pins" onto boards that they can create and save on their profiles as well as view the boards of those that they (the users) follow. 
+### Danterest is a website where users can explore categories of photos with descriptions based on their interests or the interests of those that the user follows. Users will be able to save these "pins" onto boards that they can create and save on their profiles as well as view the boards of those that they (the users) follow. 
 
 ##  **1. Setting up Heroku (0.5 Days)**
 
