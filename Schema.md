@@ -56,7 +56,7 @@
 |-----------------|-----------|---------------------------     |
 | `pin_id`        | integer   | not null, primary key          |
 | `board_id`      | integer   | not null, indexed, foreign key |
-| `note`          | string    | not null                       |
+| `description`          | string    | not null                       |
 | `created_at`    | datetime  | not null                       |
 | `updated_at`    | datetime  | not null                       |
 
