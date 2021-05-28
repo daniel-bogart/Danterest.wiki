@@ -8,7 +8,7 @@
      3. Create demo users.
 
 ##  **3. Profile (2 days)**
-     1. Allow logged-in users create and edit profiles.
+     1. Allow logged-in users to create and edit profiles.
      2. Allow logged-in users to view and add boards to profile
      3. Allow logged-in users to search pins from profile.
 
