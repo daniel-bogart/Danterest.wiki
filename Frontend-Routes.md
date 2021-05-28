@@ -1,2 +1,18 @@
-* /
-> sdfsd
+* `/`
+   * `SessionForm`
+   * `Navbar`
+* `/username`
+   * `UserProfile`
+      * `BoardIcon`
+      * `FollowersModal`
+      * `FollowingModal`
+* `/username/boardname`
+   * `Board`
+* `/pin/:id`
+   * `Pin`
+   * `SimilarInterests` (More Like This)
+* `/settings`
+   * `ProfileEdit`
+
+
+  
