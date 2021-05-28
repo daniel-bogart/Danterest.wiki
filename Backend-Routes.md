@@ -1,8 +1,8 @@
-### HTML
+# HTML
 * GET / StaticPagesController#root
 ***
 
-### API Endpoints
+# API Endpoints
 ## Users
 * POST /api/users - Account Creation
 ## Session
