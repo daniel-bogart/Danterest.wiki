@@ -8,7 +8,7 @@
       * `FollowingModal`
       * `CreateBoardModal`
 * `/:username/:boardname`
-   * `Board`
+   * `Board` (CRUD)
 * `/pin/:id`
    * `Pin`
    * `SimilarInterests` (More Like This)
