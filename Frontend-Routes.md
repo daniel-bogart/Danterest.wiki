@@ -6,6 +6,7 @@
       * `BoardIcon`
       * `FollowersModal`
       * `FollowingModal`
+      * `CreateBoardModal`
 * `/:username/:boardname`
    * `Board`
 * `/pin/:id`
