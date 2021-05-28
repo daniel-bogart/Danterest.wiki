@@ -1,7 +1,7 @@
 * `/`
    * `SessionForm`
    * `Navbar`
-* `/:username`
+* `/users/:id`
    * `UserProfile`
       * `BoardIcon`
       * `FollowersModal`
