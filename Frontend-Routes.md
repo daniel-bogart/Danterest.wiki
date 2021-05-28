@@ -12,6 +12,8 @@
 * `/pin/:id`
    * `Pin`
    * `SimilarInterests` (More Like This)
+* `/pin-builder`
+   * `NewPin`
 * `/settings`
    * `ProfileEdit`
 
