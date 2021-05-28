@@ -1,12 +1,12 @@
 * `/`
    * `SessionForm`
    * `Navbar`
-* `/username`
+* `/:username`
    * `UserProfile`
       * `BoardIcon`
       * `FollowersModal`
       * `FollowingModal`
-* `/username/boardname`
+* `/:username/:boardname`
    * `Board`
 * `/pin/:id`
    * `Pin`
