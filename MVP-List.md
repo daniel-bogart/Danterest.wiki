@@ -18,8 +18,8 @@
      3. Allows logged-in users to favorite pins.
      4. Allows logged-in users to add notes to pins.
 
-##  **5. Follows (2 days)**
-     1. Allows logged-in users to follow other users with created accounts.
+##  **5. Search Bar (2 days)**
+     1. Allows logged-in users to search for other users / pins
      2. Users can view the profiles, boards, and pins of other others with created accounts.
 
 ##  **6. Discover Feed on Homepage (2 days)**
